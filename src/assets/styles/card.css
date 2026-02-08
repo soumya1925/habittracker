@@ -1,0 +1,88 @@
+.update-card {
+    background: #9b9b9b;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+  }
+  
+  .add-btn {
+    background-color: #4caf50;
+    padding: 10px 18px;
+    color: white;
+    border-radius: 6px;
+    margin-top: 10px;
+  }
+  
+  .legend-box {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    margin-right: 8px;
+  }
+  
+  .reading {
+    background-color: #8a2be2;
+  }
+  
+  .exercise {
+    background-color: #ff9800;
+  }
+  
+  .meditation {
+    background-color: #fdd835;
+  }
+  
+
+
+  pie-container {
+
+    display: flex;
+  
+    flex-direction: column;
+  
+    align-items: center;
+  
+    justify-content: center;
+  
+  }
+  
+  
+  .legend-container {
+  
+    display: flex;
+  
+    justify-content: space-evenly;
+  
+    width: 100%;
+  
+    margin-top: 10px;
+  
+  }
+  
+  
+  .legend-item {
+  
+    display: flex;
+  
+    align-items: center;
+  
+    gap: 6px;
+  
+  }
+  
+  
+  .legend-box {
+  
+    width: 14px;
+  
+    height: 14px;
+  
+    border-radius: 2px;
+  
+  }
+
+
+  

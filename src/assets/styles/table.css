@@ -1,0 +1,25 @@
+table {
+    width: 100%;
+    background: #6b6b6b;
+    border-radius: 10px;
+    border-collapse: collapse;
+  }
+  
+  th, td {
+    padding: 12px;
+    text-align: center;
+  }
+  
+  th {
+    background: #555;
+  }
+  
+  tr:nth-child(even) {
+    background: #777;
+  }
+  
+  .action-btn {
+    margin: 0 5px;
+    padding: 5px 10px;
+  }
+  

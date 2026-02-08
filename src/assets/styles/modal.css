@@ -1,0 +1,46 @@
+.ReactModal__Overlay {
+    background: rgba(0,0,0,0.7);
+  }
+  
+  .modal {
+    background: #6b6b6b;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    margin: auto;
+    margin-top: 10%;
+  }
+  
+  .modal input,
+  .modal select,
+  .modal textarea {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 8px;
+  }
+  
+  .modal-buttons {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .radio-group {
+
+    display: flex;
+  
+    justify-content: space-between;
+  
+    margin: 10px 0;
+  
+  }
+  
+  .radio-group label {
+  
+    display: flex;
+  
+    gap: 5px;
+  
+    align-items: center;
+  
+  }
+  

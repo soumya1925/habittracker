@@ -1,0 +1,22 @@
+.dashboard-container {
+    padding: 30px;
+  }
+  
+  .dashboard-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .dashboard-card {
+    background: #6b6b6b;
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+  }
+  
+  .dashboard-title {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+  
